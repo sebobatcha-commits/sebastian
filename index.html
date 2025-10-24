@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sebastian Bača – O mne</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0e0e0e;
+      color: #f0f0f0;
+      margin: 0;
+      padding: 0;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(to right, #00bcd4, #007bff);
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.3em;
+      color: #e0e0e0;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      border-left: 5px solid #00bcd4;
+      padding-left: 10px;
+      font-size: 1.8em;
+      margin-bottom: 20px;
+    }
+
+    p, li {
+      font-size: 1.1em;
+      color: #ddd;
+    }
+
+    ul {
+      list-style-type: "⭐ ";
+      padding-left: 20px;
+    }
+
+    .photos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      margin-top: 25px;
+    }
+
+    .photos img {
+      width: 280px;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .photos img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      color: #888;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2em; }
+      .photos img { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sebastian Bača</h1>
+    <p>Študent | Hráč | Priateľský a cieľavedomý človek</p>
+  </header>
+
+  <section>
+    <h2>O mne</h2>
+    <p>Ahoj! 👋 Volám sa <strong>Sebastian Bača</strong> a študujem na <strong>Strednej odbornej škole, Kollárova 17, Sečovce</strong>. 
+    Som človek, ktorý má rád technológie, hry a spoločnosť priateľov. 
+    Rád sa učím nové veci, či už ide o moderné IT trendy, alebo o to, ako byť lepší v tom, čo robím. 
+    Mám pozitívny prístup k životu a verím, že každý deň prináša novú príležitosť niečo sa naučiť.</p>
+
+    <p>V škole sa snažím zlepšovať nielen v odbornej oblasti, ale aj v komunikácii a spolupráci s ľuďmi. 
+    Som typ človeka, ktorý má rád dobrú náladu, férovosť a tímového ducha. 
+    Do budúcnosti by som chcel pracovať v oblasti technológií – možno v IT, hernom dizajne alebo v niečom, kde sa spája kreativita a technika.</p>
+  </section>
+
+  <section>
+    <h2>Moje záľuby</h2>
+    <ul>
+      <li>🎮 Hranie počítačových hier – najradšej mám online hry, kde môžem súťažiť alebo spolupracovať s priateľmi.</li>
+      <li>🤝 Trávenie času s kamarátmi – spoločné výlety, filmy, alebo len obyčajné posedenie pri káve.</li>
+      <li>💻 Technológie a IT – baví ma sledovať novinky vo svete hardvéru a softvéru.</li>
+      <li>🎧 Hudba – počúvam rôzne žánre, podľa nálady, najmä energické a pozitívne skladby.</li>
+      <li>📸 Fotografia – občas rád zachytím pekný moment alebo prírodu.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Fotky, ktoré ma vystihujú</h2>
+    <div class="photos">
+      <img src="https://images.unsplash.com/photo-1605902711622-cfb43c4437d9" alt="Hranie hier">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Priatelia">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Technológie">
+      <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d" alt="Hudba a relax">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Fotografovanie">
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Sebastian Bača | Osobná stránka
+  </footer>
+
+</body>
+</html>
